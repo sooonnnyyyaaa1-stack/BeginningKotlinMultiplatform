@@ -1,5 +1,6 @@
 package ua.edu.chnu.kkn.beginningkotlinmultiplatform.ui.shared_mobile.main
 
+
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
