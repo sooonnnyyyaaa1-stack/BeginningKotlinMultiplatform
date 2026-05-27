@@ -58,7 +58,8 @@ kotlin {
             implementation(libs.kermit)
             implementation(libs.datetime)
             implementation(libs.compose.material3.expressive)
-
+            implementation(libs.navigation.compose)
+            implementation(libs.material.icons.core)
         }
         commonTest.dependencies {
             implementation(libs.kotlin.test)
