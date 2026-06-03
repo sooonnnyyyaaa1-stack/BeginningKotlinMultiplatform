@@ -73,7 +73,22 @@ kotlin {
             implementation(libs.datetime)
         }
     }
+    wasmJs {
+        nodejs()
+    }
+    js {
+        nodejs()
+    }
+    sourceSets {
+        wasmJsMain.dependencies {
+            implementation(npm("@js-joda/timezone", "2.25.1"))
+        }
+        jsMain.dependencies {
+            implementation(npm("@js-joda/timezone", "2.25.1"))
+        }
+    }
 }
+
 
 android {
     namespace = "ua.edu.chnu.kkn.beginningkotlinmultiplatform"
